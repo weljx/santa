@@ -6,10 +6,11 @@ document.addEventListener("DOMContentLoaded", () => {
     const star = document.querySelector('#present-open-star');
     const calendarContainer = document.querySelector('#calendar-container');
     const lutin = document.querySelector("#lutin");
-    //const surprise = document.querySelector("#surprise-24");
     let surprise = document.querySelector(`#surprise-${new Date().getDate()}`);
+    surprise = document.querySelector("#surprise-25");
 
     let today = new Date().getDate();
+    today = 25;
 
     // le grand jour
     if(today === 25)
