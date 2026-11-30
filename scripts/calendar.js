@@ -7,10 +7,10 @@ document.addEventListener("DOMContentLoaded", () => {
     const calendarContainer = document.querySelector('#calendar-container');
     const lutin = document.querySelector("#lutin");
     let surprise = document.querySelector(`#surprise-${new Date().getDate()}`);
-    surprise = document.querySelector("#surprise-25");
+    //surprise = document.querySelector("#surprise-12");
 
     let today = new Date().getDate();
-    today = 25;
+    //today = 12;
 
     // le grand jour
     if(today === 25)
