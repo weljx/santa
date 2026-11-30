@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Calendrier de l'avant</title>
+    <link rel="icon" type="image/png" href="svg/icon.svg">
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/top.css">
+    <link rel="stylesheet" href="css/calendar.css">
+    <link rel="stylesheet" href="css/opener.css">
+    <link rel="stylesheet" href="css/open.css">
+    <link rel="stylesheet" href="css/surprise.css">
+    <link rel="stylesheet" href="css/snowflakes.css">
+    <script src="scripts/calendar.js"></script>
+    <script src="scripts/snowflakes.js"></script>
+</head>
+<body>
+
+    <div id="top">
+        <div id="title">
+            Calendrier de l'avant de Perrine
+        </div>
+    </div>
+
+    <div id="opener">
+        <svg class="wave" viewBox="0 0 1440 80" preserveAspectRatio="none">
+            <path d="M0,0 L0,40 Q30,70 60,40
+             T120,40 T180,40 T240,40 T300,40 T360,40 T420,40 T480,40 T540,40
+             T600,40 T660,40 T720,40 T780,40 T840,40 T900,40 T960,40 T1020,40
+             T1080,40 T1140,40 T1200,40 T1260,40 T1320,40 T1380,40 T1440,40
+             L1440,0 Z" fill="#FFDBDC"/>
+        </svg>
+        <a href="index.html">
+            <img src="svg/lutin.svg" id="lutin" alt="lutin"/>
+        </a>
+    </div>
+
+    <div id="calendar">
+        <div id="calendar-container"></div>
+    </div>
+
+    <div id="mystery-page">
+        <div id="mystery-box">
+            <button id="open-mystery-btn">Ouvrir la boîte mystère</button>
+        </div>
+        <img id="disney" src="img/disney.png" alt="disney"/>
+    </div>
+
+    <button id="to-mystery-btn" class="arrow-btn">
+        <img src="svg/arrow-down.svg" alt="arrow down">
+    </button>
+
+    <button id="to-calendar-btn" class="arrow-btn">
+        <img src="svg/arrow-up.svg" alt="arrow up">
+    </button>
+
+    <div id="present-open" class="open">
+        <div id="present-open-box">
+            <img src="svg/gift-top.svg" id="present-top" alt="present-top">
+            <div id="present-bottom">
+                <img src="svg/gift-bottom.svg" alt="present-bottom">
+                <div id="present-open-day">x</div>
+            </div>
+        </div>
+        <img src="svg/star.svg" id="present-open-star" alt="present-open-star"/>
+    </div>
+
+    <div id="surprises">
+        <div id="surprise-1" class="surprise">
+            <div class="surprise-title">+1 Pièce mystère</div>
+            <img class="surprise-img" src="svg/mystery.svg" alt="surprise-img"/>
+        </div>
+        <div id="surprise-2" class="surprise">
+            <div class="surprise-title">1 paquet de chocolats</div>
+            <img class="surprise-img" src="img/sup2.png" alt="surprise-img"/>
+        </div>
+        <div id="surprise-3" class="surprise">
+            <div class="surprise-title">+10 000 aura</div>
+            <img class="surprise-img" src="img/sup3.jpg" alt="surprise-img"/>
+        </div>
+        <div id="surprise-4" class="surprise">
+            <div class="surprise-title">+1 Pièce mystère</div>
+            <img class="surprise-img" src="svg/mystery.svg" alt="surprise-img"/>
+        </div>
+        <div id="surprise-5" class="surprise">
+            <div class="surprise-title">1 belle rose</div>
+            <img class="surprise-img" src="img/sup5.png" alt="surprise-img"/>
+        </div>
+        <div id="surprise-6" class="surprise">
+            <div class="surprise-title">1 massage de 1 heure !</div>
+            <img class="surprise-img" src="img/sup6.png" alt="surprise-img"/>
+        </div>
+        <div id="surprise-7" class="surprise">
+            <div class="surprise-title">+1 Pièce mystère</div>
+            <img class="surprise-img" src="svg/mystery.svg" alt="surprise-img"/>
+        </div>
+        <div id="surprise-8" class="surprise">
+            <div class="surprise-title">1 boîte de thé Cosy Cinnamon</div>
+            <img class="surprise-img" src="img/sup8.png" alt="surprise-img"/>
+        </div>
+        <div id="surprise-9" class="surprise">
+            <div class="surprise-title">1 bouteille de Coca rien que pour toi !</div>
+            <img class="surprise-img" src="img/sup9.png" alt="surprise-img"/>
+        </div>
+        <div id="surprise-10" class="surprise">
+            <div class="surprise-title">+1 Pièce mystère</div>
+            <img class="surprise-img" src="svg/mystery.svg" alt="surprise-img"/>
+        </div>
+        <div id="surprise-11" class="surprise">
+            <div class="surprise-title">+1 vote pour LFI !</div>
+            <img class="surprise-img" src="img/sup11.png" alt="surprise-img"/>
+        </div>
+        <div id="surprise-12" class="surprise">
+            <div class="surprise-title">1 super table de nuit ikéa</div>
+            <img class="surprise-img" src="img/sup12.png" alt="surprise-img"/>
+        </div>
+        <div id="surprise-13" class="surprise">
+            <div class="surprise-title">+1 Pièce mystère</div>
+            <img class="surprise-img" src="svg/mystery.svg" alt="surprise-img"/>
+        </div>
+        <div id="surprise-14" class="surprise">
+            <div class="surprise-title">1 beau dessin de Victor</div>
+            <img class="surprise-img" src="img/sup14.png" alt="surprise-img"/>
+        </div>
+        <div id="surprise-15" class="surprise">
+            <div class="surprise-title">Du bon chocolat en poudre !</div>
+            <img class="surprise-img" src="img/sup15.png" alt="surprise-img"/>
+        </div>
+        <div id="surprise-16" class="surprise">
+            <div class="surprise-title">+1 Pièce mystère</div>
+            <img class="surprise-img" src="svg/mystery.svg" alt="surprise-img"/>
+        </div>
+        <div id="surprise-17" class="surprise">
+            <div class="surprise-title">Encore des chocolats !!!!!</div>
+            <img class="surprise-img" src="img/sup2.png" alt="surprise-img"/>
+        </div>
+        <div id="surprise-18" class="surprise">
+            <div class="surprise-title">1 gateau de Victor (tu as le droit de manger Victor)</div>
+            <img class="surprise-img" src="img/sup18.png" alt="surprise-img"/>
+        </div>
+        <div id="surprise-19" class="surprise">
+            <div class="surprise-title">+1 Pièce mystère</div>
+            <img class="surprise-img" src="svg/mystery.svg" alt="surprise-img"/>
+        </div>
+        <div id="surprise-20" class="surprise">
+            <div class="surprise-title">Un bouquet de Victors</div>
+            <img class="surprise-img" src="img/sup20.png" alt="surprise-img"/>
+        </div>
+        <div id="surprise-21" class="surprise">
+            <div class="surprise-title">1 massage de 1000 heures !!!</div>
+            <img class="surprise-img" src="img/sup21.png" alt="surprise-img"/>
+        </div>
+        <div id="surprise-22" class="surprise">
+            <div class="surprise-title">+1 Pièce mystère</div>
+            <img class="surprise-img" src="svg/mystery.svg" alt="surprise-img"/>
+        </div>
+        <div id="surprise-23" class="surprise">
+            <div class="surprise-title">1 place de cinéma avec ton amoureux (c'est toi qui choisis le film)</div>
+            <img class="surprise-img" src="img/sup23.png" alt="surprise-img"/>
+        </div>
+        <div id="surprise-24" class="surprise">
+            <div class="surprise-title">10,67€ chez Sostrene Grene</div>
+            <img class="surprise-img" src="img/sup24.png" alt="surprise-img"/>
+        </div>
+        <div id="surprise-25" class="surprise">
+            <div class="surprise-title">+1 Pièce mystère</div>
+            <img class="surprise-img" src="svg/mystery.svg" alt="surprise-img"/>
+        </div>
+    </div>
+
+</body>
+</html>

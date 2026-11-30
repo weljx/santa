@@ -1,0 +1,102 @@
+#calendar{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: start;
+    height: 80vh;
+}
+
+#calendar-container{
+    width: 1200px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.calendar-centered {
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+.present{
+    width: 200px;
+    height: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.cliquable:hover{
+    cursor: pointer;
+}
+
+.present:hover .present-icon{
+    width: 160px;
+}
+
+.present-icon{
+    width: 150px;
+    transition: .2s;
+}
+
+.present-day{
+    position: absolute;
+    top: -40px;
+    font-size: 90px;
+    color: var(--text);
+    text-shadow: 2px 2px var(--title-shadow);
+}
+
+.present-unable {
+    animation: open-anim-shake 1s;
+}
+
+.arrow-btn {
+    position: absolute;
+    right: 50%;
+    background-color: transparent;
+    border: none;
+    translate: 50% 0;
+    transition: .2s;
+}
+
+#to-mystery-btn {
+    bottom: 50px;
+}
+
+#to-calendar-btn {
+    bottom: -100px;
+}
+
+.arrow-btn:hover {
+    cursor: pointer;
+    scale: 1.1;
+}
+
+.arrow-btn img {
+    width: 80px;
+}
+
+#mystery-page {
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#mystery-box {
+    width: 598px;
+    height: 598px;
+    border: solid black 10px;
+    border-radius: 10px;
+}
+
+.mystery-cell {
+    width: 200px;
+    position: absolute;
+    top: 150vh;
+    left: 50vw;
+}

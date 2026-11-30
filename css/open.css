@@ -1,0 +1,160 @@
+#present-open{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    scale: 0;
+    z-index: 101;
+}
+
+#present-top {
+    position: absolute;
+    transform: translate(-50%, -50%);
+    z-index: 101;
+}
+
+#present-bottom {
+    position: absolute;
+    transform: translate(-50%, -50%);
+    z-index: 101;
+}
+
+#present-open-day{
+    position: absolute;
+    top: 600px;
+    right: 50px;
+    transform: translate(-50%, -50%);
+    font-size: 200px;
+    color: var(--bg);
+    width: 200px;
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 102;
+}
+
+#present-open-box {
+    transform: translate(-50%, -50%) rotate(0deg);
+}
+
+#present-open-star {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    translate: -50% -50%;
+    scale: 0;
+    width: 1000px;
+}
+
+#present-open-box:hover {
+    cursor: pointer;
+}
+
+.open-anim-shake {
+    animation: open-anim-shake 1s .4s infinite;
+    transform: translate(-50%, -50%) rotate(0deg);
+    scale: 1;
+}
+
+#present-open.open-anim-display {
+    animation: open-anim-display .4s;
+    transform: translate(-50%, -50%);
+    scale: 1;
+}
+
+.open-top-anim {
+    animation: open-top-anim .8s;
+    top: -50em;
+    left: -60em;
+    transform: translate(-50%, -50%) rotate(-90deg);
+}
+
+.open-bottom-anim {
+    animation: open-bottom-anim .8s;
+    top: 100em;
+}
+
+.star-anim {
+    animation:
+        open-anim-display .8s forwards,
+        rotate 10s linear infinite;
+}
+
+#lutin {
+    scale: 0;
+    position: absolute;
+    bottom: -120px;
+    right: 100px;
+    width: 300px;
+    transition: .2s;
+}
+
+#lutin:hover {
+    cursor: pointer;
+    bottom: -80px;
+}
+
+@keyframes open-anim-display {
+    0% {
+        scale: 0;
+    }
+    75% {
+        scale: 1.1;
+    }
+    100% {
+        scale: 1;
+    }
+}
+
+@keyframes open-anim-shake {
+    0% {
+        rotate: 0deg;
+    }
+    10% {
+        rotate: 5deg;
+    }
+    20% {
+        rotate: -5deg;
+    }
+    30% {
+        rotate: 5deg;
+    }
+    40% {
+        rotate: 0deg;
+    }
+    100% {
+        rotate: 0deg;
+    }
+}
+
+@keyframes open-top-anim {
+    0% {
+        top: 0;
+        left: 0;
+        transform: translate(-50%, -50%) rotate(0deg);
+    }
+    100% {
+        top: -50em;
+        left: -60em;
+        transform: translate(-50%, -50%) rotate(-80deg);
+    }
+}
+
+@keyframes open-bottom-anim {
+    0% {
+        top: 0;
+    }
+    100% {
+        top: 100em;
+    }
+}
+
+@keyframes rotate {
+    0% {
+        rotate: 0deg;
+    }
+    100% {
+        rotate: 360deg;
+    }
+}

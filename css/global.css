@@ -1,0 +1,26 @@
+@font-face {
+    font-family: 'Christmas';
+    src: url('../fonts/Christmas.otf') format('truetype');
+}
+
+* {
+    user-select: none;
+}
+
+html{
+    --bg: #DC3E42;
+    --text: #FFDBDC;
+    --title: #FFDBDC;
+    --title-shadow: #641723;
+
+    font-family: Christmas, serif;
+}
+
+body{
+    padding: 0;
+    margin: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: var(--bg);
+    overflow: hidden;
+}

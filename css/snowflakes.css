@@ -1,0 +1,29 @@
+.snowflakes {
+    position: absolute;
+    top: -10em;
+    --start-left: 0;
+    --fall-duration: 0;
+    animation:
+            fall var(--fall-duration) linear,
+            rotate 6s linear infinite;
+}
+
+@keyframes fall {
+    0% {
+        top: -10em;
+        left: var(--start-left);
+    }
+    100% {
+        top: 150em;
+        left: var(--start-left);
+    }
+}
+
+@keyframes rotate {
+    from {
+        rotate: 0deg;
+    }
+    to {
+        rotate: 360deg;
+    }
+}

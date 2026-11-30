@@ -1,0 +1,12 @@
+#top{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 20vh;
+}
+
+#title{
+    font-size: 120px;
+    color: var(--title);
+    text-shadow: 2px 2px var(--title-shadow);
+}

@@ -1,0 +1,92 @@
+.surprise {
+    position: absolute;
+    width: 500px;
+    height: 550px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    scale: 0;
+    z-index: 150;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    font-size: 100px;
+}
+
+.surprise.open-surprise-anim {
+    animation: open-anim-display .8s;
+    scale: 1;
+}
+
+.surprise.close-surprise-anim {
+    animation: open-anim-hide .2s;
+    scale: 0;
+}
+
+.surprise-img {
+    max-width: 400px;
+    max-height: 400px;
+}
+
+.surprise-title {
+    text-align: center;
+    width: 600px;
+}
+
+#open-mystery-btn {
+    display: none;
+    position: relative;
+    border: 3px solid var(--title-shadow);
+    border-radius: 20px;
+    z-index: 100;
+    background-color: var(--text);
+    top: 50%;
+    left: 50%;
+    translate: -50% -50%;
+    font-family: Christmas, sans-serif;
+    font-size: 60px;
+    padding: 20px;
+}
+
+#open-mystery-btn:hover {
+    cursor: pointer;
+    background-color: #efc8c9;
+}
+
+.mystery-close {
+    animation: mystery-close 1s;
+    opacity: 0;
+}
+
+#disney {
+    position: absolute;
+    width: 1200px;
+    top: 150%;
+    left: 50%;
+    translate: -50% -50%;
+    scale: 0;
+}
+
+#mystery-page .disney-open {
+    animation: disney-open 10s;
+    scale: 1;
+}
+
+@keyframes mystery-close {
+    0% {
+        opacity: 1;
+    }
+    100% {
+        opacity: 0;
+    }
+}
+
+@keyframes disney-open {
+    0% {
+        scale: 0;
+    }
+    100% {
+        scale: 1;
+    }
+}
