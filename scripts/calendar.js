@@ -10,7 +10,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     let today = new Date().getDate();
 
-    let change = 9;
+    let change = 0;
     if(change > 0)
     {
         today = change;
