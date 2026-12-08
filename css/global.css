@@ -24,3 +24,7 @@ body{
     background-color: var(--bg);
     overflow: hidden;
 }
+
+@media (max-width: 600px) {
+    width: 100%;
+}

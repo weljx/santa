@@ -1,5 +1,5 @@
 document.addEventListener('DOMContentLoaded', () => {
-    createSnow();
+    if(window.innerWidth > 600) createSnow();
 })
 
 function createSnow() {
@@ -15,7 +15,7 @@ function generateSnowflakes() {
     const randIndex = rand(1, 7)
     snow.src = `svg/snow${randIndex}.svg`;
     snow.style.width = `${rand(20, 50)}px`;
-    snow.style.setProperty("--start-left", `${rand(0, 100)}em`);
+    snow.style.setProperty("--start-left", `${rand(0, 100)}vw`);
     const duration = rand(20, 35);
     snow.style.setProperty("--fall-duration", `${duration}s`);
     document.body.appendChild(snow);

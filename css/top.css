@@ -10,3 +10,11 @@
     color: var(--title);
     text-shadow: 2px 2px var(--title-shadow);
 }
+
+@media (max-width: 600px) {
+    #title {
+        font-size: 70px;
+        width: 75%;
+        text-align: center;
+    }
+}

@@ -7,10 +7,15 @@ document.addEventListener("DOMContentLoaded", () => {
     const calendarContainer = document.querySelector('#calendar-container');
     const lutin = document.querySelector("#lutin");
     let surprise = document.querySelector(`#surprise-${new Date().getDate()}`);
-    //surprise = document.querySelector("#surprise-12");
 
     let today = new Date().getDate();
-    //today = 12;
+
+    let change = 9;
+    if(change > 0)
+    {
+        today = change;
+        surprise = document.querySelector(`#surprise-${change}`);
+    }
 
     // le grand jour
     if(today === 25)
@@ -116,12 +121,15 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 
     // affichage des pièces mystère
-    for(let i = 0; i < today/3; i++) {
-        const img = document.createElement("img");
-        img.src = "svg/mystery.svg";
-        img.classList.add("mystery-cell");
-        img.style.translate = `${-300 + 200*(i%3)}px ${-300 + 200*Math.floor(i/3)}px`;
-        document.querySelector("#mystery-box").appendChild(img);
+    if(window.innerWidth > 600)
+    {
+        for(let i = 0; i < today/3; i++) {
+            const img = document.createElement("img");
+            img.src = "svg/mystery.svg";
+            img.classList.add("mystery-cell");
+            img.style.translate = `${-300 + 200*(i%3)}px ${-300 + 200*Math.floor(i/3)}px`;
+            document.querySelector("#mystery-box").appendChild(img);
+        }
     }
 
     // déplacement de la page vers le mystère

@@ -158,3 +158,23 @@
         rotate: 360deg;
     }
 }
+
+@media (max-width: 600px) {
+    #present-top {
+        width: 400px;
+    }
+
+    #present-bottom img{
+        width: 400px;
+    }
+
+    #present-open-day {
+        top: 280px;
+        right: -70px;
+        font-size: 120px;
+    }
+
+    #present-open-star {
+        width: 600px;
+    }
+}

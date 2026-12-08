@@ -100,3 +100,18 @@
     top: 150vh;
     left: 50vw;
 }
+
+@media (max-width: 600px) {
+
+    #calendar-container{
+        width: 400px;
+    }
+
+    #mystery-page {
+        display: none;
+    }
+
+    .arrow-btn {
+        display: none;
+    }
+}

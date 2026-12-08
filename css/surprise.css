@@ -90,3 +90,19 @@
         scale: 1;
     }
 }
+
+@media (max-width: 600px) {
+    .surprise-img {
+        max-width: 250px;
+        max-height: 250px;
+    }
+
+    .surprise-title {
+        width: 300px;
+        font-size: 60px;
+    }
+
+    .surprise {
+        height: 400px;
+    }
+}
